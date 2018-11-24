@@ -10,7 +10,6 @@ Vaatimukset clientiltä:
 * Siisti ulkoasu
 * HP-health -yhteensopivuus
   - HP-palvelimien valvonta ja ylläpitorajapinta
-*  
 
 Projektissa käytetään seuraavia kirjastoja:
 - [React](https://reactjs.org/)
