@@ -1,6 +1,7 @@
 Web-selain clientti on rakennettu React kirjastolla.
 
 Vaatimukset clientiltä:
+* Yhteensopivuus Firefox ja Chrome selaimille. 
 * CPU käyttö% valvonta
 * Muistin käytön valvonta
 * Lämpötilojen valvonta
