@@ -1,5 +1,17 @@
 Web-selain clientti on rakennettu React kirjastolla.
 
+Vaatimukset clientiltä:
+* CPU käyttö% valvonta
+* Muistin käytön valvonta
+* Lämpötilojen valvonta
+* Vanhan datan tarkasteleminen
+* Overview näkymä
+* "Mobile first" -käyttöliittymä
+* Siisti ulkoasu
+* HP-health -yhteensopivuus
+  - HP-palvelimien valvonta ja ylläpitorajapinta
+*  
+
 Projektissa käytetään seuraavia kirjastoja:
 - [React](https://reactjs.org/)
 - [Bootstrap](https://getbootstrap.com/)
