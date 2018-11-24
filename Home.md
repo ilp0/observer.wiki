@@ -13,6 +13,8 @@ Observer koostuu kolmesta tärkeästä osasta:
 * Slave
   - Kevyt ohjelma joka kerää dataa koneesta ja lähettää ne Master Serverille
 
+![](https://imgur.com/CkAZnUN.png)
+
 Projektin avainsanat:
 * Node.js
 * Npm
