@@ -1,6 +1,7 @@
 Web-selain clientti on rakennettu React kirjastolla.
 
 Projektissa käytetään seuraavia kirjastoja:
+- [React](https://reactjs.org/)
 - [Bootstrap](https://getbootstrap.com/)
   * CSS/JS-kirjasto ulkoasua varten
 - [reactstrap](https://reactstrap.github.io/)
