@@ -32,16 +32,15 @@ Projektissa käytetään seuraavia kirjastoja:
 Main app. Sisältää logiikan WebSocketille sekä 
 
 
-
 ## **ServerCards**
+
+Containeri Server componenteille. Myös logiikka näytettävälle sisällölle.
 
 Props:
 * servers
   - Array joka sisältää kaikki Serverit ja niiden datat.
 * allClick
   - Painike viewinmuuttamiseen.
-
-Containeri Server componenteille. Myös logiikka näytettävälle sisällölle.
 
 **getAllServerCards()**
 
@@ -65,6 +64,8 @@ id = palvelimen UID
 
 ## Server
 
+Server componentti. Joko kortti overview näkymässä tai "extended view" jossa tarkka kuvaus palvelimesta ja graafeja.
+
 Props:
 * Slave
   - Valitun serverin data. Objekti App komponentin servers -arraysta.
@@ -72,8 +73,6 @@ Props:
   - Painike "extended viewiä" varten
 * extendedView
   - Valinta näytetäänkö palvelin korttina vai extended viewissä.
-
-Server componentti. Joko kortti overview näkymässä tai "extended view" jossa tarkka kuvaus palvelimesta ja graafeja.
 
 **openServer()**
 
@@ -87,6 +86,8 @@ Server componentti. Joko kortti overview näkymässä tai "extended view" jossa 
 
 ## ChartCard
 
+Graafikortti. Näyttää react-vis kirjaston avulla graafin propseissa annetusta datasta.
+
 Props:
 * data 
   - Näytettävä data
@@ -94,8 +95,6 @@ Props:
   - Graafin maksimi
 * title
   - Graafin otsikko
-
-Graafikortti. Näyttää react-vis kirjaston avulla graafin propseissa annetusta datasta.
 
 ## Nav
 
