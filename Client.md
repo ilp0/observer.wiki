@@ -1,9 +1,23 @@
 Web-selain clientti on rakennettu React kirjastolla.
 
-## Desktop -näkymä
+Sisältö:
+* [Desktop-näkymä](#Desktop-näkymä)
+* [Desktop-extendedview](#Desktop-extendedview)
+* [Mobiilinäkymä](#Mobiilinäkymä)
+* [Vaatimukset](#Vaatimukset-clientiltä)
+* [Käytetyt kirjastot](#Käytetyt-kirjastot)
+* [Komponentit](#Komponentit)
+  - [App](#App)
+  - [ServerCards](#ServerCards)
+  - [Server](#Server)
+  - [ChartCard](#ChartCard)
+  - [Nav](#Nav)
+ 
+
+## Desktop-näkymä
 ![Observer-UI](https://imgur.com/0z2nTIM.png) 
 
-## Desktop -extendedview
+## Desktop-extendedview
 ![extendedview](https://imgur.com/N1YmYMV.png)
 
 ## Mobiilinäkymä
