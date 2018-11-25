@@ -3,6 +3,9 @@ Web-selain clientti on rakennettu React kirjastolla.
 ## Desktop -näkymä
 ![Observer-UI](https://imgur.com/0z2nTIM.png) 
 
+## Desktop -extendedview
+![extendedview](https://imgur.com/N1YmYMV.png)
+
 ## Mobiilinäkymä
 ![Mobile-UI](https://imgur.com/Gzaoi2q.png)
 
