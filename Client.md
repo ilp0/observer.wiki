@@ -1,5 +1,7 @@
 Web-selain clientti on rakennettu React kirjastolla.
 
+![Observer-UI](https://imgur.com/0z2nTIM.png) ![Mobile-UI](https://imgur.com/Gzaoi2q.png)
+
 Vaatimukset clientiltä:
 * Yhteensopivuus Firefox ja Chrome selaimille. 
 * CPU käyttö% valvonta
