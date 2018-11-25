@@ -27,6 +27,10 @@ Projektissa käytetään seuraavia kirjastoja:
 
 ## Komponentit
 
+**App**
+
+Main app. Sisältää logiikan WebSocketille sekä 
+
 **ServerCards**
 
 Props:
@@ -36,15 +40,15 @@ Containeri Server componenteille. Myös logiikka näytettävälle sisällölle.
 
 **getAllServerCards()**
 
-Hakee kaikki Server kortit näkyviin overview/etusivu näkymää varten.
+> Hakee kaikki Server kortit näkyviin overview/etusivu näkymää varten.
 
 **getOneServerCard()**
 
-Hakee yhden Server kortin. Yksittäisnäkymää varten.
+> Hakee yhden Server kortin. Yksittäisnäkymää varten.
 
 **handleClick(id)**
 
-Hoitaa overviewissä palvelinpainikkeen klikkauksen.
+> Hoitaa overviewissä palvelinpainikkeen klikkauksen.
 
 id = palvelimen UID
 
@@ -53,6 +57,7 @@ id = palvelimen UID
 Jos view[0] on 0, ajetaan getAllServerCards() funktio ja näkyviin tulee kaikki palvelimet.
 
 jos view[0] on 1, ajetaan getOneServerCards() funktio ja näkyviin tulee yhden serverin data.
+
 ### Server
 
 Props:
@@ -62,13 +67,13 @@ Server componentti. Joko kortti overview näkymässä tai "extended view" jossa 
 
 **openServer()**
 
-Painike ServerCardsin handleclick funktiolle.
+> Painike ServerCardsin handleclick funktiolle.
 
 **render()**
 
-Jos extendedView on 0, näkyviin tulee kortti palvelimesta jossa on CPU ja muistinkäyttö, online status sekä painike tarkemman tiedon näyttämiseksi.
+> Jos extendedView on 0, näkyviin tulee kortti palvelimesta jossa on CPU ja muistinkäyttö, online status sekä painike tarkemman tiedon näyttämiseksi.
 
-Jos extendedView on 1, näkyviin tulee palvelimen nimi, IP-osoite, graafi CPU:n käytöstä sekä graafi Muistinkäytöstä.
+> Jos extendedView on 1, näkyviin tulee palvelimen nimi, IP-osoite, graafi CPU:n käytöstä sekä graafi Muistinkäytöstä.
 
 ### ChartCard
 
