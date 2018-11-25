@@ -22,3 +22,45 @@ Projektissa käytetään seuraavia kirjastoja:
   * Chart -library
 - [react-popup](https://react-popup.elazizi.com/)
   * Popup ja modal library
+
+***
+
+## Komponentit
+
+**ServerCards**
+
+  Containeri Server componenteille. Myös logiikka näytettävälle sisällölle.
+
+**getAllServerCards()**
+
+  Hakee kaikki Server kortit näkyviin overview/etusivu näkymää varten.
+
+**getOneServerCard()**
+
+  Hakee yhden Server kortin. Yksittäisnäkymää varten.
+
+**handleClick(id)**
+
+  Hoitaa overviewissä palvelinpainikkeen klikkauksen.
+
+  id = palvelimen UID
+
+**render()**
+
+  Jos view[0] on 0, ajetaan getAllServerCards() funktio ja näkyviin tulee kaikki palvelimet.
+
+  jos view[0] on 1, ajetaan getOneServerCards() funktio ja näkyviin tulee yhden serverin data.
+
+### Server
+
+**openServer()**
+
+**render()**
+
+
+
+### ChartCard
+
+### Nav
+
+
