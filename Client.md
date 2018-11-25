@@ -56,7 +56,7 @@ Sisältö:
 
 ## **App**
 
-Main app. Sisältää logiikan WebSocketille sekä 
+Main app. 
 
 
 ## **ServerCards**
