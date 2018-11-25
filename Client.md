@@ -25,16 +25,21 @@ Projektissa käytetään seuraavia kirjastoja:
 
 ***
 
-## Komponentit
+# Komponentit
 
-**App**
+## **App**
 
 Main app. Sisältää logiikan WebSocketille sekä 
 
-**ServerCards**
+
+
+## **ServerCards**
 
 Props:
-* .
+* servers
+  - Array joka sisältää kaikki Serverit ja niiden datat.
+* allClick
+  - Painike viewinmuuttamiseen.
 
 Containeri Server componenteille. Myös logiikka näytettävälle sisällölle.
 
@@ -54,14 +59,19 @@ id = palvelimen UID
 
 **render()**
 
-Jos view[0] on 0, ajetaan getAllServerCards() funktio ja näkyviin tulee kaikki palvelimet.
+> Jos view[0] on 0, ajetaan getAllServerCards() funktio ja näkyviin tulee kaikki palvelimet.
 
-jos view[0] on 1, ajetaan getOneServerCards() funktio ja näkyviin tulee yhden serverin data.
+> jos view[0] on 1, ajetaan getOneServerCards() funktio ja näkyviin tulee yhden serverin data.
 
-### Server
+## Server
 
 Props:
-* .
+* Slave
+  - Valitun serverin data. Objekti App komponentin servers -arraysta.
+* selectServer
+  - Painike "extended viewiä" varten
+* extendedView
+  - Valinta näytetäänkö palvelin korttina vai extended viewissä.
 
 Server componentti. Joko kortti overview näkymässä tai "extended view" jossa tarkka kuvaus palvelimesta ja graafeja.
 
@@ -75,18 +85,24 @@ Server componentti. Joko kortti overview näkymässä tai "extended view" jossa 
 
 > Jos extendedView on 1, näkyviin tulee palvelimen nimi, IP-osoite, graafi CPU:n käytöstä sekä graafi Muistinkäytöstä.
 
-### ChartCard
+## ChartCard
 
 Props:
-* .
+* data 
+  - Näytettävä data
+* max
+  - Graafin maksimi
+* title
+  - Graafin otsikko
 
-Graafikortti.
+Graafikortti. Näyttää react-vis kirjaston avulla graafin propseissa annetusta datasta.
 
-
-
-### Nav
+## Nav
 
 Props:
- * .
+* servers
+  - Array joka sisältää kaikki Serverit ja niiden datat.
+* allClick
+  - Painike viewinmuuttamiseen.
 
 
