@@ -20,6 +20,8 @@ Web-selain clientti on rakennettu React kirjastolla.
 * HP-health -yhteensopivuus
   - HP-palvelimien valvonta ja ylläpitorajapinta
 
+***
+
 ## Käytetyt kirjastot
 - [React](https://reactjs.org/)
 - [Bootstrap](https://getbootstrap.com/)
