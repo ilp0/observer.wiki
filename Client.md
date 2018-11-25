@@ -6,7 +6,9 @@ Web-selain clientti on rakennettu React kirjastolla.
 ## Mobiilinäkymä
 ![Mobile-UI](https://imgur.com/Gzaoi2q.png)
 
-Vaatimukset clientiltä:
+***
+
+## Vaatimukset clientiltä
 * Yhteensopivuus Firefox ja Chrome selaimille. 
 * CPU käyttö% valvonta
 * Muistin käytön valvonta
