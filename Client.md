@@ -29,38 +29,59 @@ Projektissa käytetään seuraavia kirjastoja:
 
 **ServerCards**
 
-  Containeri Server componenteille. Myös logiikka näytettävälle sisällölle.
+Props:
+* .
+
+Containeri Server componenteille. Myös logiikka näytettävälle sisällölle.
 
 **getAllServerCards()**
 
-  Hakee kaikki Server kortit näkyviin overview/etusivu näkymää varten.
+Hakee kaikki Server kortit näkyviin overview/etusivu näkymää varten.
 
 **getOneServerCard()**
 
-  Hakee yhden Server kortin. Yksittäisnäkymää varten.
+Hakee yhden Server kortin. Yksittäisnäkymää varten.
 
 **handleClick(id)**
 
-  Hoitaa overviewissä palvelinpainikkeen klikkauksen.
+Hoitaa overviewissä palvelinpainikkeen klikkauksen.
 
-  id = palvelimen UID
+id = palvelimen UID
 
 **render()**
 
-  Jos view[0] on 0, ajetaan getAllServerCards() funktio ja näkyviin tulee kaikki palvelimet.
+Jos view[0] on 0, ajetaan getAllServerCards() funktio ja näkyviin tulee kaikki palvelimet.
 
-  jos view[0] on 1, ajetaan getOneServerCards() funktio ja näkyviin tulee yhden serverin data.
-
+jos view[0] on 1, ajetaan getOneServerCards() funktio ja näkyviin tulee yhden serverin data.
 ### Server
+
+Props:
+* .
+
+Server componentti. Joko kortti overview näkymässä tai "extended view" jossa tarkka kuvaus palvelimesta ja graafeja.
 
 **openServer()**
 
+Painike ServerCardsin handleclick funktiolle.
+
 **render()**
 
+Jos extendedView on 0, näkyviin tulee kortti palvelimesta jossa on CPU ja muistinkäyttö, online status sekä painike tarkemman tiedon näyttämiseksi.
 
+Jos extendedView on 1, näkyviin tulee palvelimen nimi, IP-osoite, graafi CPU:n käytöstä sekä graafi Muistinkäytöstä.
 
 ### ChartCard
 
+Props:
+* .
+
+Graafikortti.
+
+
+
 ### Nav
+
+Props:
+ * .
 
 
