@@ -18,7 +18,7 @@ Sisältö:
 ![Observer-UI](https://imgur.com/0z2nTIM.png) 
 
 ## Desktop-extendedview
-![extendedview](https://imgur.com/N1YmYMV.png)
+![extendedview](https://imgur.com/WheUsaL.png)
 
 ## Mobiilinäkymä
 ![Mobile-UI](https://imgur.com/Gzaoi2q.png)
